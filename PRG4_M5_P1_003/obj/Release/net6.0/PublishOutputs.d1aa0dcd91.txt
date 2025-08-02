@@ -1,0 +1,14 @@
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 6\PRG4_M5_P1_003\PRG4_M5_P1_003\bin\Release\net6.0\publish\PRG4_M5_P1_003.exe
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 6\PRG4_M5_P1_003\PRG4_M5_P1_003\bin\Release\net6.0\publish\appsettings.Development.json
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 6\PRG4_M5_P1_003\PRG4_M5_P1_003\bin\Release\net6.0\publish\appsettings.json
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 6\PRG4_M5_P1_003\PRG4_M5_P1_003\bin\Release\net6.0\publish\PRG4_M5_P1_003.dll
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 6\PRG4_M5_P1_003\PRG4_M5_P1_003\bin\Release\net6.0\publish\PRG4_M5_P1_003.deps.json
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 6\PRG4_M5_P1_003\PRG4_M5_P1_003\bin\Release\net6.0\publish\PRG4_M5_P1_003.runtimeconfig.json
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 6\PRG4_M5_P1_003\PRG4_M5_P1_003\bin\Release\net6.0\publish\PRG4_M5_P1_003.pdb
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 6\PRG4_M5_P1_003\PRG4_M5_P1_003\bin\Release\net6.0\publish\Newtonsoft.Json.dll
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 6\PRG4_M5_P1_003\PRG4_M5_P1_003\bin\Release\net6.0\publish\System.Data.SqlClient.dll
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 6\PRG4_M5_P1_003\PRG4_M5_P1_003\bin\Release\net6.0\publish\runtimes\win-arm64\native\sni.dll
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 6\PRG4_M5_P1_003\PRG4_M5_P1_003\bin\Release\net6.0\publish\runtimes\win-x64\native\sni.dll
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 6\PRG4_M5_P1_003\PRG4_M5_P1_003\bin\Release\net6.0\publish\runtimes\win-x86\native\sni.dll
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 6\PRG4_M5_P1_003\PRG4_M5_P1_003\bin\Release\net6.0\publish\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\SEMESTER 3\PEMROGRAMAN 4\Pertemuan Minggu 6\PRG4_M5_P1_003\PRG4_M5_P1_003\bin\Release\net6.0\publish\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
